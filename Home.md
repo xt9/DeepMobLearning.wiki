@@ -1,5 +1,3 @@
-Welcome to the DeepMobLearning wiki!
-
 ### **Machine sides**
 Simulation chamber
 Insert/Extract Data models and Polymer from the top
