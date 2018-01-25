@@ -1,5 +1,5 @@
 ## **Machine sides**
-**Simulation chamber  **
+**Simulation chamber**  
 Insert/Extract Data models and Polymer from the top  
 Extract Matter/Pristine matter from all other sides  
 
